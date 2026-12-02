@@ -6,6 +6,7 @@ Product designer in São Paulo. I've spent 16 years moving between advertising, 
 
 - **[workspace//kit](https://github.com/atempel/workspace-kit)**: generates structured workspaces for AI projects, with `AGENTS.md` and `CLAUDE.md` layers so agents start with the right context.
 - **[Sonic Obsidian](https://github.com/atempel/sonic-obsidian)**: an audio visualizer inspired by the old Winamp visualizations, and the project where my design-to-code process with AI came together.
+- **[Stack Atlas](https://github.com/atempel/stack-atlas)**: a questionnaire that maps the tools you use and draws your ecosystem, including which ones your AI can reach through MCP. Bilingual (EN/PT-BR), and it runs entirely in your browser. [Try it](https://atempel.github.io/stack-atlas/).
 - **Molde** (working name): open-source tooling to help designers and developers write a proper `DESIGN.md`, so coding agents stop guessing what your design system looks like.
 - **Working Illusion**: my blog and YouTube channel about AI experiments, design and code. Coming soon.
 - **Mise**: recipes, meal plans, pantry and grocery list as one connected system. I manage it by talking to Claude through an MCP connector, and browse the same data in a mobile app.
